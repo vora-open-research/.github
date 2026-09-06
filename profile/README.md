@@ -35,6 +35,6 @@ Python · FastAPI · React · TypeScript · PostgreSQL · pgvector · AWS · Doc
 - Email: hello@vora-technologies.com
 - Website: https://vora-technologies.com
 - LinkedIn: https://www.linkedin.com/company/voratechnologies
-- Upwork: https://www.upwork.com/agencies/voratechnologies
+- Up-work: https://www.upwork.com/agencies/voratechnologies
 - YouTube: https://www.youtube.com/@vora-technologies
-- FaceBook: https://web.facebook.com/vora.technologies
+- Facebook: https://web.facebook.com/vora.technologies
