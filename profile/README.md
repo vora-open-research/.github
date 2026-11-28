@@ -1,40 +1,32 @@
-# Vora Technologies
+# Vora Open Research
 
-Building intelligent software, AI-powered systems, cloud platforms, and human-centered automation.
+**Science · Artificial Intelligence · Engineering**
 
-## What We Build
+Vora Open Research is an independent, founder-led initiative for multidisciplinary AI research and open-source engineering. Its focus is on applying AI and machine learning to real-world problems in science and beyond.
 
-- Applied AI systems
-- Generative AI solutions
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI workflows
-- Human-in-the-Loop AI systems
-- Machine learning systems
-- Cloud-native software platforms
-- Intelligent business automation
+## Vision and mission
 
-## Engineering Principles
+**Vision.** Build an international research community where scientists and engineers develop AI methods and tools that others can scrutinize, reproduce, and use.
 
-AI should automate routine work and support better decisions while preserving human oversight where risk, uncertainty, cost, or accountability matters.
+**Mission.** Investigate practical problems through rigorous research, share methods and findings openly where possible, and turn validated results into dependable software.
 
-**AI Analysis → Risk / Uncertainty → Human Review → Controlled Action**
+## Research directions
 
-## Current Focus
+- **AI for Science.** Use AI to support scientific measurement, modelling, and analysis. Areas of interest include chemistry, especially organic and analytical chemistry, as well as biochemistry, zoology, and physics. Collaborators can bring questions from other disciplines. Evaluate methods with domain expertise and relevant scientific evidence.
+- **AI and machine learning.** Study applied AI, generative AI, agentic AI, and decision intelligence. Evaluate how systems perform in realistic settings, where they fail, and how they communicate uncertainty to the people using them.
 
-- Vora Assistant
-- Enterprise knowledge systems
-- AI-powered workflow automation
-- Cloud and production AI engineering
+## From research to production
 
-## Technology Areas
+The engineering goal is to turn validated research prototypes into reliable, scalable, secure, and maintainable systems. Before deployment, evaluate performance and failure modes in the intended setting and define operating limits. For deployed systems, plan for monitoring, human oversight where consequences warrant it, and ongoing maintenance.
 
-Python · FastAPI · React · TypeScript · PostgreSQL · pgvector · AWS · Docker · Terraform · GitHub Actions · LLMs · RAG · Agentic AI
+## Open science and responsible engineering
 
-## Connect
+- **Scientific integrity and reproducibility.** Record methods, data provenance, and experimental conditions. Use appropriate baselines and report uncertainty, negative results, and limitations. Share code and environment details needed to repeat results where feasible.
+- **Open science and open source.** Aim to share findings, tools, and reusable research materials where permissions, privacy, and safety allow. Apply FAIR principles to research data and metadata, including documenting access conditions. Use OSI-approved licenses for open-source software releases and contribute improvements upstream where appropriate.
+- **Responsible AI and software security.** Assess risks in context, including privacy, bias, and potential misuse. Review dependencies and protect the software supply chain. Document intended uses, known limits, and responsibilities for human oversight.
 
-[Email](hello@vora-technologies.com) |
-[Website](https://vora-technologies.com) |
-[LinkedIn](https://www.linkedin.com/company/voratechnologies) |
-[YouTube](https://www.youtube.com/@vora-technologies) |
-[Facebook](https://web.facebook.com/vora.technologies) |
-[Up-work](https://www.upwork.com/agencies/voratechnologies)
+These practices draw on the [UNESCO Recommendation on Open Science](https://www.unesco.org/en/open-science), the [FAIR Guiding Principles](https://www.gofair.foundation/fair-principles), [The Turing Way](https://book.the-turing-way.org/), the [Open Source Definition](https://opensource.org/osd), the voluntary [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), and [OpenSSF security guidance](https://openssf.org/resources/guides/).
+
+## Collaboration
+
+We welcome researchers, scientists, engineers, developers, and students who want to propose research questions, reproduce findings, review methods, or contribute code and documentation. As projects take shape, we aim to build international collaborations at a pace that supports careful review and sustained maintenance.
